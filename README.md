@@ -1,4 +1,4 @@
-# Check-Air & Eco-Tips 🌬️
+# Check-Air & Eco-Tips 
 
 **Mini Project**
 **แอปพลิเคชันตรวจสอบคุณภาพอากาศและมลพิษในประเทศไทย ("Check-Air & Eco-Tips)**
@@ -9,18 +9,18 @@ Check-Air & Eco-Tips เป็นแอปพลิเคชันที่พ�
 
 ---
 
-## 📸 Screenshots
+##  Screenshots
 *(นำรูปภาพหน้าจอจากไฟล์ Mini-Project_665412071-5-2.pdf หน้า Login, หน้า Home และหน้า Detail มาลากวางที่นี่)*
 
 <div align="center">
-  <img src="[URL_รูปหน้า_Login](https://github.com/user-attachments/assets/41c17674-1ddb-4749-8bde-46270e9f6595)" width="250" />
-  <img src="[URL_รูปหน้า_Home](https://github.com/user-attachments/assets/2b8ef503-75a5-401a-ba4b-7fe7231b0137)" width="250" />
-  <img src="[URL_รูปหน้า_Detail](https://github.com/user-attachments/assets/c381684e-fcc2-415e-b71c-613a38f17ae8)" width="250" />
+  <img src="(https://github.com/user-attachments/assets/41c17674-1ddb-4749-8bde-46270e9f6595)" width="250" />
+  <img src="(https://github.com/user-attachments/assets/2b8ef503-75a5-401a-ba4b-7fe7231b0137)" width="250" />
+  <img src="(https://github.com/user-attachments/assets/c381684e-fcc2-415e-b71c-613a38f17ae8)" width="250" />
 </div>
 
 ---
 
-## ✨ Features (ฟีเจอร์หลัก)
+##  Features (ฟีเจอร์หลัก)
 
 * **Real-time Monitoring:** ตรวจสอบค่า AQI, PM2.5, PM10 และสภาพอากาศแบบเรียลไทม์ 
 * **77 Provinces Coverage:** รองรับการดึงข้อมูลครอบคลุมทั้ง 77 จังหวัดในประเทศไทย
@@ -31,7 +31,7 @@ Check-Air & Eco-Tips เป็นแอปพลิเคชันที่พ�
 
 ---
 
-## 🛠️ Tech Stack & Libraries
+##  Tech Stack & Libraries
 
 * **Framework:** Flutter (Dart)
 * **State Management:** `StatefulWidget` & `setState`
@@ -41,7 +41,7 @@ Check-Air & Eco-Tips เป็นแอปพลิเคชันที่พ�
 
 ---
 
-## 📡 API Reference
+##  API Reference
 
 โปรเจคนี้ใช้ข้อมูลแบบ Open Source จาก **Open-Meteo**:
 * [Open-Meteo Air Quality API](https://open-meteo.com/en/docs/air-quality-api) (สำหรับข้อมูล AQI, PM2.5, PM10, CO, NO2, SO2, O3)
@@ -49,7 +49,7 @@ Check-Air & Eco-Tips เป็นแอปพลิเคชันที่พ�
 
 ---
 
-## 👨‍💻 Developer
+##  Developer
 
 **Thanachit Kanya**
 * Information Technology / Computer Science Student
