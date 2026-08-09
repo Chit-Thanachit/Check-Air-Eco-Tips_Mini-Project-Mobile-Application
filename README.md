@@ -13,9 +13,9 @@ Check-Air & Eco-Tips เป็นแอปพลิเคชันที่พ�
 *(นำรูปภาพหน้าจอจากไฟล์ Mini-Project_665412071-5-2.pdf หน้า Login, หน้า Home และหน้า Detail มาลากวางที่นี่)*
 
 <div align="center">
-  <img src="(https://github.com/user-attachments/assets/2b8ef503-75a5-401a-ba4b-7fe7231b0137)" width="250" />
-  <img src="(https://github.com/user-attachments/assets/c381684e-fcc2-415e-b71c-613a38f17ae8)" width="250" />
-  <img src="(https://github.com/user-attachments/assets/41c17674-1ddb-4749-8bde-46270e9f6595)" width="250" />
+  <img src="https://github.com/user-attachments/assets/2b8ef503-75a5-401a-ba4b-7fe7231b0137" width="250" />
+  <img src="https://github.com/user-attachments/assets/c381684e-fcc2-415e-b71c-613a38f17ae8" width="250" />
+  <img src="https://github.com/user-attachments/assets/41c17674-1ddb-4749-8bde-46270e9f6595" width="250" />
 </div>
 
 ---
