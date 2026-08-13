@@ -7,7 +7,7 @@ Check-Air & Eco-Tips is a Flutter application developed to help users monitor re
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/c381684e-fcc2-415e-b71c-613a38f17ae8" width="250" />
