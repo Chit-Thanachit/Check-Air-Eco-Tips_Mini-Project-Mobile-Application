@@ -1,15 +1,13 @@
 # Check-Air & Eco-Tips 
 
 **Mini Project**
-**แอปพลิเคชันตรวจสอบคุณภาพอากาศและมลพิษในประเทศไทย ("Check-Air & Eco-Tips)**
+**Air Quality and Pollution Monitoring Application in Thailand**
 
-Check-Air & Eco-Tips เป็นแอปพลิเคชันที่พัฒนาขึ้นเพื่อช่วยให้ผู้ใช้งานสามารถติดตามสถานการณ์คุณภาพอากาศ (AQI) ฝุ่นละอองขนาดเล็ก (PM2.5 และ PM10) 
-และสภาพอากาศ (อุณหภูมิและความชื้น) ได้แบบ Real-time ครอบคลุมพื้นที่ทั้ง 77 จังหวัดทั่วประเทศไทย โดยดึงข้อมูลที่แม่นยำจากฐานข้อมูลภายนอก 
-(RESTful API) พร้อมด้วย "Eco-Tips" หรือคำแนะนำในการปฏิบัติตัวเพื่อรักษาสุขภาพและลดการสร้างมลพิษใน ชีวิตประจำวันอย่างเหมาะสมกับสถานการณ์ 
+Check-Air & Eco-Tips is a Flutter application developed to help users monitor real-time air quality index (AQI), particulate matter (PM2.5 and PM10), and weather conditions (temperature and humidity). The app covers all 77 provinces across Thailand by fetching accurate data from an external RESTful API. Additionally, it provides "Eco-Tips"—practical health guidelines and actionable advice to help users protect their health and reduce pollution based on current air quality situations.
 
 ---
 
-##  Screenshots
+## 📸 Screenshots
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/c381684e-fcc2-415e-b71c-613a38f17ae8" width="250" />
@@ -19,36 +17,36 @@ Check-Air & Eco-Tips เป็นแอปพลิเคชันที่พ�
 
 ---
 
-##  Features (ฟีเจอร์หลัก)
+## Features
 
-* **Real-time Monitoring:** ตรวจสอบค่า AQI, PM2.5, PM10 และสภาพอากาศแบบเรียลไทม์ 
-* **77 Provinces Coverage:** รองรับการดึงข้อมูลครอบคลุมทั้ง 77 จังหวัดในประเทศไทย
-* **Dynamic Color Indicators:** ตัวเลข AQI และกรอบพื้นหลังเปลี่ยนสีอัตโนมัติตามระดับความรุนแรงของฝุ่น (มาตรฐาน US AQI)
-* **Smart Eco-Tips:** ระบบแสดงคำแนะนำการปฏิบัติตัว (เช่น การสวมหน้ากากอนามัย, การงดกิจกรรมกลางแจ้ง) ซึ่งเปลี่ยนแปลงตามค่า AQI ปัจจุบัน
-* **Auto-Refresh & Pull-to-Refresh:** มีระบบตั้งเวลาอัปเดตข้อมูลจาก API อัตโนมัติทุกๆ 1 ชั่วโมง และรองรับการดึงหน้าจอลงเพื่อรีเฟรชข้อมูลด้วยตัวเอง
-* **Form Validation:** ระบบหน้า Login พร้อมการตรวจสอบความถูกต้องของข้อมูล (Validation) และซ่อนรหัสผ่านเพื่อความปลอดภัย
+* **Real-time Monitoring:** Track real-time AQI, PM2.5, PM10, and current weather conditions.
+* **77 Provinces Coverage:** Supports accurate data retrieval for all 77 provinces in Thailand.
+* **Dynamic Color Indicators:** The AQI values and background colors dynamically adapt based on air pollution severity (US AQI Standard).
+* **Smart Eco-Tips:** Displays situation-based health recommendations (e.g., wearing a mask, avoiding outdoor activities) that change according to the current AQI level.
+* **Auto-Refresh & Pull-to-Refresh:** Automatically fetches updated API data every hour and supports pull-to-refresh for manual data syncing.
+* **Form Validation:** Includes a secure login screen with input validation and password masking.
 
 ---
 
-##  Tech Stack & Libraries
+## Tech Stack & Libraries
 
 * **Framework:** Flutter (Dart)
 * **State Management:** `StatefulWidget` & `setState`
-* **API Integration:** `http` package สำหรับเรียกใช้ RESTful APIs
-* **Data Parsing:** `dart:convert` สำหรับจัดการข้อมูลรูปแบบ JSON
-* **Asynchronous Programming:** `Future`, `async/await`, และ `Timer`
+* **API Integration:** `http` package for handling RESTful API requests
+* **Data Parsing:** `dart:convert` for JSON data processing
+* **Asynchronous Programming:** `Future`, `async/await`, and `Timer`
 
 ---
 
-##  API Reference
+## API Reference
 
-โปรเจคนี้ใช้ข้อมูลแบบ Open Source จาก **Open-Meteo**:
-* [Open-Meteo Air Quality API](https://open-meteo.com/en/docs/air-quality-api) (สำหรับข้อมูล AQI, PM2.5, PM10, CO, NO2, SO2, O3)
-* [Open-Meteo Weather API](https://open-meteo.com/en/docs) (สำหรับข้อมูลอุณหภูมิ, ความชื้น, ความเร็วลม)
+This project utilizes open-source data from **Open-Meteo**:
+* [Open-Meteo Air Quality API](https://open-meteo.com/en/docs/air-quality-api) (for AQI, PM2.5, PM10, CO, NO2, SO2, and O3 data)
+* [Open-Meteo Weather API](https://open-meteo.com/en/docs) (for temperature, humidity, and wind speed data)
 
 ---
 
-##  Developer
+## Developer
 
 **Thanachit Kanya**
 * Information Technology / Computer Science Student
